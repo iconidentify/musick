@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+*.sfc
+data/*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
